@@ -3,8 +3,6 @@ marp: true
 theme: default
 ---
 
-update URL and QR code
-
 ![bg right fit](assets/qr-code-slides.svg)
 
 # [ccmi-cdt.github.io/supergit](https://ccmi-cdt.github.io/supergit)
