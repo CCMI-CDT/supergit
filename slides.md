@@ -64,9 +64,9 @@ A few ice-breaker questions...
 
 ![bg right fit](assets/qr-code-menti.svg)
 
-# [menti.com/ alyib1bai6nh](https://www.menti.com/alyib1bai6nh)
+# [menti.com/ aljx8ixssr8v](https://www.menti.com/aljx8ixssr8v)
 
-# Or enter code: 1276 2603
+# Or enter code: 2959 8599
 
 ---
 
@@ -146,7 +146,7 @@ Rank these commits on cleanliness:
 
 <center>
 
-## https://www.menti.com/alyib1bai6nh
+## https://www.menti.com/aljx8ixssr8v
 
 |                   |                   |
 | ----------------- | ----------------- |
@@ -467,7 +467,7 @@ Rank each of these bug reports...
 
 <center>
 
-## https://www.menti.com/alyib1bai6nh
+## https://www.menti.com/aljx8ixssr8v
 
 |                |                |
 | -------------- | -------------- |
