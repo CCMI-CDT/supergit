@@ -3,7 +3,7 @@ marp: true
 theme: default
 ---
 
-TODO: update URL and QR code
+update URL and QR code
 
 ![bg right fit](assets/qr-code-slides.svg)
 
@@ -484,7 +484,7 @@ Rank each of these bug reports...
 <!-- prettier-ignore-start -->
 
 * There are lots of nice features in GitHub issues and GitHub projects.
-* No spoilers here: they'll be covered on Friday.
+* No spoilers here: they'll be covered on Thursday.
 
 ---
 
@@ -531,6 +531,35 @@ git commit -m "A commit message
 
 Co-authored-by: Matthew Scroggs <mscroggs@users.no-reply.github.com>"
 ```
+
+---
+
+# Conflicts
+
+[github.com/CCMI-CDT/supergit-conflict-activity](https://github.com/CCMI-CDT/supergit-conflict-activity)
+
+- Clone the respository
+- Make a new branch
+- Make corrections to the file `numbers.py`
+- Push your changes
+- Open a pull request
+
+---
+
+# Conflicts
+
+[github.com/CCMI-CDT/supergit-conflict-activity](https://github.com/CCMI-CDT/supergit-conflict-activity)
+
+- While you've been busy, I've been fixing my code formatting with `ruff`
+- In pairs:
+    - Fix one person's merge conflicts using command line:
+        ```bash
+        git checkout main
+        git pull
+        git checkout YOUR_BRANCH
+        git merge main
+        ```
+    - Fix the other person's merge conflicts using GitHub's interface
 
 ---
 
