@@ -60,16 +60,6 @@ footer: `git` superpowers (and licensing). 2026-11-30.
 
 ---
 
-A few ice-breaker questions...
-
-![bg right fit](assets/qr-code-menti.svg)
-
-# [menti.com/ alyib1bai6nh](https://www.menti.com/alyib1bai6nh)
-
-# Or enter code: 1276 2603
-
----
-
 # 0. Staging area, and commit cleanliness
 
 ---
@@ -145,8 +135,6 @@ Co-authored-by: Matthew Scroggs <mscroggs@users.no-reply.github.com>
 Rank these commits on cleanliness:
 
 <center>
-
-## https://www.menti.com/alyib1bai6nh
 
 |                   |                   |
 | ----------------- | ----------------- |
@@ -466,8 +454,6 @@ _footer: Logos from Wikimedia Commons, Trademarks of respective owners.
 Rank each of these bug reports...
 
 <center>
-
-## https://www.menti.com/alyib1bai6nh
 
 |                |                |
 | -------------- | -------------- |
