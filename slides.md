@@ -3,7 +3,7 @@ marp: true
 theme: default
 ---
 
-TODO: update URL and QR code
+update URL and QR code
 
 ![bg right fit](assets/qr-code-slides.svg)
 
