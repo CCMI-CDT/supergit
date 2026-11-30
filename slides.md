@@ -534,6 +534,35 @@ Co-authored-by: Matthew Scroggs <mscroggs@users.no-reply.github.com>"
 
 ---
 
+# Conflicts
+
+[github.com/CCMI-CDT/supergit-conflict-activity](https://github.com/CCMI-CDT/supergit-conflict-activity)
+
+- Clone the respository
+- Make a new branch
+- Make corrections to the file `numbers.py`
+- Push your changes
+- Open a pull request
+
+---
+
+# Conflicts
+
+[github.com/CCMI-CDT/supergit-conflict-activity](https://github.com/CCMI-CDT/supergit-conflict-activity)
+
+- While you've been busy, I've been fixing my code formatting with `ruff`
+- In pairs:
+    - Fix one person's merge conflicts using command line:
+        ```bash
+        git checkout main
+        git pull
+        git checkout YOUR_BRANCH
+        git merge main
+        ```
+    - Fix the other person's merge conflicts using GitHub's interface
+
+---
+
 # 5. Choosing a license
 
 ---
