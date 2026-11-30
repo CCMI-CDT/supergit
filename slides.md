@@ -484,7 +484,7 @@ Rank each of these bug reports...
 <!-- prettier-ignore-start -->
 
 * There are lots of nice features in GitHub issues and GitHub projects.
-* No spoilers here: they'll be covered on Friday.
+* No spoilers here: they'll be covered on Thursday.
 
 ---
 
