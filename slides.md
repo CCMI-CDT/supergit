@@ -567,6 +567,12 @@ Co-authored-by: Matthew Scroggs <mscroggs@users.no-reply.github.com>"
 
 # Open source
 
+- What do we mean by 'open source'?
+
+---
+
+# Open source
+
 <!-- prettier-ignore-start -->
 
 - [Open source initiative defines 10 things that make a project open source](https://opensource.org/osd).
